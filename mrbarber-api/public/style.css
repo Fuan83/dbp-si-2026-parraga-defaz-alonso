@@ -1,0 +1,705 @@
+:root {
+    --bg-color: #F8F9FA;
+    --text-dark: #111111;
+    --text-light: #FFFFFF;
+    --card-bg: #1A1A1A;
+    --border-color: #333333;
+    --accent: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+}
+
+/* Barra de Navegación */
+.barra-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    gap: 1rem;
+}
+
+.logotipo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.logo-svg {
+    width: 34px;
+    height: 34px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.enlaces-navegacion a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin: 0 1rem;
+    font-weight: 600;
+}
+
+/* Layout Principal */
+.seccion-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    gap: 4rem;
+    min-height: 80vh;
+}
+
+.texto-principal {
+    flex: 1;
+}
+
+.subtitulo {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+.texto-principal h1 {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    margin: 1rem 0;
+    font-weight: 700;
+}
+
+.texto-principal p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 2rem;
+    max-width: 400px;
+}
+
+/* Botones Globales */
+.boton {
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    display: inline-block;
+    text-align: center;
+}
+
+.enlace-boton {
+    text-decoration: none;
+}
+
+.boton:focus-visible,
+.boton-opcion:focus-visible,
+.input-fecha:focus-visible,
+.input-texto:focus-visible,
+.select-minutos:focus-visible,
+.enlaces-navegacion a:focus-visible,
+.icono-red:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.boton-oscuro {
+    background-color: var(--text-dark);
+    color: var(--text-light);
+}
+
+.boton-borde {
+    background-color: transparent;
+    border: 1px solid var(--text-dark);
+    color: var(--text-dark);
+}
+
+.boton-claro {
+    background-color: var(--text-light);
+    color: var(--text-dark);
+}
+
+.boton-claro:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.botones-accion {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+/* Tarjeta Oscura (Widget) */
+.tarjeta-reserva {
+    flex: 1;
+    background-color: var(--card-bg);
+    color: var(--text-light);
+    padding: 2.5rem;
+    border-radius: 20px;
+    max-width: 550px;
+    width: 100%;
+}
+
+.encabezado-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.paso {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Opciones del formulario */
+.grupo-formulario {
+    margin-bottom: 2rem;
+}
+
+.grupo-formulario .etiqueta-paso,
+.grupo-formulario label {
+    display: block;
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.campo-cliente {
+    margin-top: 1rem;
+}
+
+.grupo-formulario .etiqueta-cliente {
+    display: block;
+    font-size: 0.8rem;
+    color: #A0A0A0;
+    margin-bottom: 0.45rem;
+    letter-spacing: 0.5px;
+    text-transform: none;
+}
+
+.input-texto {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-light);
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.input-texto:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.input-fecha {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-light);
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color-scheme: dark;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.input-fecha:hover {
+    border-color: var(--accent);
+}
+
+.cuadricula-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.boton-opcion {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-light);
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+    text-align: center;
+}
+
+.boton-opcion:hover:not(.deshabilitado):not(:disabled) {
+    border-color: var(--accent);
+}
+
+.boton-opcion.activo {
+    background-color: var(--accent);
+    color: var(--text-dark);
+    border-color: var(--accent);
+}
+
+/* Selector de hora y reloj redondo de manecillas */
+.selector-hora-box {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.hora-elegida {
+    font-size: 0.95rem;
+    color: #E5E7EB;
+    font-weight: 600;
+}
+
+.popover-reloj {
+    margin-top: 1rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    background-color: #121212;
+}
+
+.reloj-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.reloj-dial {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+    background: radial-gradient(circle, #1D1D1D 0%, #141414 100%);
+    flex-shrink: 0;
+}
+
+.reloj-fondo-logo {
+    position: absolute;
+    inset: 44px;
+    width: calc(100% - 88px);
+    height: calc(100% - 88px);
+    color: rgba(255, 255, 255, 0.14);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.numeros-reloj {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+}
+
+.numero-hora {
+    position: absolute;
+    width: 32px;
+    height: 32px;
+    margin-left: -16px;
+    margin-top: -16px;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-light);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.numero-hora:hover:not(:disabled) {
+    border-color: var(--accent);
+}
+
+.numero-hora.activo {
+    background-color: var(--accent);
+    color: var(--text-dark);
+}
+
+.manecilla {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: 50% 100%;
+    border-radius: 999px;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.manecilla-hora {
+    width: 4px;
+    height: 58px;
+    margin-left: -2px;
+    background-color: var(--text-light);
+}
+
+.manecilla-minuto {
+    width: 2px;
+    height: 82px;
+    margin-left: -1px;
+    background-color: #9CA3AF;
+}
+
+.centro-reloj {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background-color: var(--text-light);
+    z-index: 4;
+}
+
+.panel-periodo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    min-width: 115px;
+}
+
+.boton-periodo {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-light);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.boton-periodo.activo {
+    background-color: var(--text-light);
+    color: var(--text-dark);
+    border-color: var(--text-light);
+}
+
+.reloj-lectura {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-top: 0.25rem;
+}
+
+#reloj-digital {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.panel-periodo .etiqueta-min {
+    font-size: 0.75rem;
+    color: #9CA3AF;
+    margin-bottom: 0;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.select-minutos {
+    background-color: #1A1A1A;
+    color: var(--text-light);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 6px 8px;
+    width: 100%;
+    -moz-appearance: textfield;
+}
+
+.select-minutos::-webkit-outer-spin-button,
+.select-minutos::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.aviso-reloj {
+    margin-top: 0.9rem;
+    font-size: 0.82rem;
+    color: #9CA3AF;
+    text-align: center;
+}
+
+.aviso-reloj.error {
+    color: #FF6B6B;
+}
+
+/* Pie del form (dentro de la tarjeta negra) */
+.pie-formulario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    border-top: 1px solid var(--border-color);
+    padding-top: 1.5rem;
+    margin-top: 1rem;
+}
+
+.resumen p {
+    margin: 0;
+}
+
+#resumen-servicio {
+    font-weight: 600;
+}
+
+#resumen-fechahora {
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Panel CRUD de turnos */
+.panel-turnos {
+    max-width: 420px;
+}
+
+.mensaje-estado {
+    min-height: 1.25rem;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    color: #A0A0A0;
+}
+
+.mensaje-estado[data-tipo="error"] {
+    color: #FF6B6B;
+}
+
+.mensaje-estado[data-tipo="exito"] {
+    color: #6EE7B7;
+}
+
+.lista-turnos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.item-turno {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.acciones-turno {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.boton-mini {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid var(--border-color);
+    background: transparent;
+    color: var(--text-light);
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.boton-mini:hover {
+    border-color: var(--accent);
+}
+
+/* FOOTER GENERAL */
+.pie-pagina {
+    background-color: #0A0A0A;
+    color: #A0A0A0;
+    padding: 4rem 5%;
+    margin-top: 4rem;
+    border-top: 1px solid #222;
+}
+
+.contenedor-pie {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.columna-marca h3 {
+    color: var(--text-light);
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.columna-marca p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+    max-width: 85%;
+}
+
+.columna-info h4 {
+    color: #666666;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.columna-info p,
+.columna-info a {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.columna-info a:hover:not(.icono-red) {
+    color: #888888;
+}
+
+/* ICONOS DE REDES SOCIALES */
+.redes-sociales {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.columna-info .redes-sociales a.icono-red {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid var(--text-light);
+    color: var(--text-light);
+    margin-bottom: 0;
+    transition: all 0.3s ease;
+}
+
+.columna-info .redes-sociales a.icono-red:hover {
+    background-color: var(--text-light);
+    color: #0A0A0A;
+    border-color: var(--text-light);
+}
+
+/* Tablet apaisada / pantallas intermedias */
+@media (max-width: 1180px) {
+    .seccion-principal {
+        flex-wrap: wrap;
+        gap: 2.5rem;
+    }
+
+    .texto-principal {
+        flex: 1 1 100%;
+    }
+
+    .tarjeta-reserva,
+    .panel-turnos {
+        max-width: none;
+        flex: 1 1 360px;
+    }
+}
+
+/* Responsividad general y del footer */
+@media (max-width: 768px) {
+    .barra-navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .seccion-principal {
+        flex-direction: column;
+        gap: 2.5rem;
+    }
+
+    .texto-principal h1 {
+        font-size: 2.8rem;
+    }
+
+    .tarjeta-reserva,
+    .panel-turnos {
+        padding: 1.5rem;
+        max-width: 100%;
+    }
+
+    .cuadricula-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .item-turno {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .pie-formulario {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contenedor-pie {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .columna-marca p {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .popover-reloj {
+        padding: 0.9rem;
+        overflow-x: auto;
+    }
+
+    .reloj-layout {
+        gap: 1rem;
+    }
+}
+
+.acciones-panel {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.boton-peligro {
+    border-color: #991B1B;
+    color: #FCA5A5;
+}
+
+.boton-peligro:hover:not(:disabled) {
+    border-color: #EF4444;
+    background-color: rgba(239, 68, 68, 0.14);
+}
+
+.boton-mini:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}

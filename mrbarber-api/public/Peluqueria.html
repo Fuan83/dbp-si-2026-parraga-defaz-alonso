@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none"%3E%3Cpath d="M18 11C18 8.2 24.3 6 32 6C39.7 6 46 8.2 46 11C46 13.8 39.7 16 32 16C24.3 16 18 13.8 18 11Z" stroke="%23FFFFFF" stroke-width="3.2" stroke-linejoin="round"/%3E%3Cpath d="M19.5 12L21 29.5M44.5 12L43 29.5" stroke="%23FFFFFF" stroke-width="3.2" stroke-linecap="round"/%3E%3Cpath d="M14 28.5C9 29.5 8.5 34.5 14 35.5C21.5 36.8 29 38.5 37 38.5C46 38.5 52.5 35.5 53 31.5C53.4 28.2 48.5 27.2 43.2 28.2" stroke="%23FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/%3E%3Cpath d="M21 49.5V39.5L32 45.5L43 39.5V49.5" stroke="%23FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/%3E%3Cpath d="M32 54.5C29.5 51 24.5 50.5 21 53C18.5 54.8 16.5 55.2 14.5 53.8C14.8 57.2 18.8 59.5 24 58.6C27.5 58 30.2 56.5 32 54.5Z" fill="%23FFFFFF"/%3E%3Cpath d="M32 54.5C34.5 51 39.5 50.5 43 53C45.5 54.8 47.5 55.2 49.5 53.8C49.2 57.2 45.2 59.5 40 58.6C36.5 58 33.8 56.5 32 54.5Z" fill="%23FFFFFF"/%3E%3C/svg%3E'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr.Barber - Barbería &amp; Estilo</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Importar fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="barra-navegacion">
+        <div class="logotipo">
+            <svg class="logo-svg" aria-hidden="true" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Copa del sombrero -->
+                <path d="M18 11C18 8.2 24.3 6 32 6C39.7 6 46 8.2 46 11C46 13.8 39.7 16 32 16C24.3 16 18 13.8 18 11Z"
+                      stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/>
+                <path d="M19.5 12L21 29.5M44.5 12L43 29.5"
+                      stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                <!-- Ala curva del sombrero -->
+                <path d="M14 28.5C9 29.5 8.5 34.5 14 35.5C21.5 36.8 29 38.5 37 38.5C46 38.5 52.5 35.5 53 31.5C53.4 28.2 48.5 27.2 43.2 28.2"
+                      stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Letra M -->
+                <path d="M21 49.5V39.5L32 45.5L43 39.5V49.5"
+                      stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Bigote -->
+                <path d="M32 54.5C29.5 51 24.5 50.5 21 53C18.5 54.8 16.5 55.2 14.5 53.8C14.8 57.2 18.8 59.5 24 58.6C27.5 58 30.2 56.5 32 54.5Z"
+                      fill="currentColor"/>
+                <path d="M32 54.5C34.5 51 39.5 50.5 43 53C45.5 54.8 47.5 55.2 49.5 53.8C49.2 57.2 45.2 59.5 40 58.6C36.5 58 33.8 56.5 32 54.5Z"
+                      fill="currentColor"/>
+            </svg>
+            <span>MR.BARBER</span>
+        </div>
+        <nav class="enlaces-navegacion">
+            <a href="Servicios.html" target="_blank" rel="noopener noreferrer">Servicios</a>
+            <a href="Ubicacion.html">Ubicación</a>
+            <a href="Ubicacion.html#contacto">Contacto</a>
+        </nav>
+        <button type="button" class="boton boton-oscuro" id="boton-reservar-header">Reservar turno</button>
+    </header>
+
+    <main class="seccion-principal">
+        <!-- Lado Izquierdo -->
+        <section class="texto-principal">
+            <span class="subtitulo">BARBERÍA &amp; ESTILO MASCULINO</span>
+            <h1>Tu mejor corte, a tu hora.</h1>
+            <p>Elige tu servicio, el día y la hora. Confirmas en menos de un minuto, sin llamadas ni esperas.</p>
+            <div class="botones-accion">
+                <button type="button" class="boton boton-oscuro">Agendar ahora</button>
+                <a href="Servicios.html" target="_blank" rel="noopener noreferrer" class="boton boton-borde enlace-boton">Ver servicios</a>
+            </div>
+        </section>
+
+        <!-- Lado Derecho: Formulario / Tarjeta -->
+        <section class="tarjeta-reserva">
+            <div class="encabezado-tarjeta">
+                <h2>Agenda tu turno</h2>
+                <span class="paso">Paso 1 de 3</span>
+            </div>
+
+            <form id="formulario-reserva">
+                <!-- Paso 1 -->
+                <div class="grupo-formulario">
+                    <span class="etiqueta-paso">1 · SERVICIO Y CLIENTE</span>
+                    <div class="cuadricula-opciones cuadricula-2" id="servicios">
+                        <button type="button" class="boton-opcion" data-value="Corte clásico">Corte clásico <span>30 min</span></button>
+                        <button type="button" class="boton-opcion" data-value="Fade">Fade <span>45 min</span></button>
+                        <button type="button" class="boton-opcion" data-value="Barba">Barba <span>30 min</span></button>
+                        <button type="button" class="boton-opcion" data-value="Corte + barba">Corte + barba <span>60 min</span></button>
+                    </div>
+
+                    <div class="campo-cliente">
+                        <label for="nombre-cliente" class="etiqueta-cliente">Nombre de quien agenda</label>
+                        <input
+                            type="text"
+                            id="nombre-cliente"
+                            name="nombre-cliente"
+                            class="input-texto"
+                            placeholder="Ej. Juan Párraga"
+                            maxlength="80"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="grupo-formulario">
+                    <label for="fecha-reserva" class="etiqueta-paso">2 · DÍA (LUNES A DOMINGO)</label>
+                    <input type="date" id="fecha-reserva" name="fecha-reserva" class="input-fecha" required>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="grupo-formulario">
+                    <span class="etiqueta-paso">3 · HORA</span>
+                    <div class="selector-hora-box">
+                        <button type="button" class="boton boton-claro" id="boton-seleccionar-hora">
+                            Seleccionar hora
+                        </button>
+                        <span id="hora-seleccionada-texto" class="hora-elegida">Sin hora elegida</span>
+                    </div>
+
+                    <!-- Popover / Reloj redondo de manecillas -->
+                    <div class="popover-reloj" id="popover-reloj" hidden>
+                        <div class="reloj-layout">
+                            <div class="reloj-dial" id="reloj-dial" role="group" aria-label="Reloj de manecillas para elegir hora">
+                                <!-- Fondo con el logo de Mr.Barber -->
+                                <svg class="reloj-fondo-logo" aria-hidden="true" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 11C18 8.2 24.3 6 32 6C39.7 6 46 8.2 46 11C46 13.8 39.7 16 32 16C24.3 16 18 13.8 18 11Z"
+                                          stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+                                    <path d="M19.5 12L21 29.5M44.5 12L43 29.5"
+                                          stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+                                    <path d="M14 28.5C9 29.5 8.5 34.5 14 35.5C21.5 36.8 29 38.5 37 38.5C46 38.5 52.5 35.5 53 31.5C53.4 28.2 48.5 27.2 43.2 28.2"
+                                          stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M21 49.5V39.5L32 45.5L43 39.5V49.5"
+                                          stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M32 54.5C29.5 51 24.5 50.5 21 53C18.5 54.8 16.5 55.2 14.5 53.8C14.8 57.2 18.8 59.5 24 58.6C27.5 58 30.2 56.5 32 54.5Z"
+                                          fill="currentColor"/>
+                                    <path d="M32 54.5C34.5 51 39.5 50.5 43 53C45.5 54.8 47.5 55.2 49.5 53.8C49.2 57.2 45.2 59.5 40 58.6C36.5 58 33.8 56.5 32 54.5Z"
+                                          fill="currentColor"/>
+                                </svg>
+
+                                <!-- Manecillas -->
+                                <div class="manecilla manecilla-hora" id="manecilla-hora"></div>
+                                <div class="manecilla manecilla-minuto" id="manecilla-minuto"></div>
+                                <div class="centro-reloj"></div>
+
+                                <!-- Números del 1 al 12 (se rellenan con JS) -->
+                                <div class="numeros-reloj" id="numeros-reloj"></div>
+                            </div>
+
+                            <!-- Selector AM / PM fuera de la bola redonda -->
+                            <div class="panel-periodo" aria-label="Periodo del día">
+                                <button type="button" class="boton-periodo activo" data-periodo="AM">AM</button>
+                                <button type="button" class="boton-periodo" data-periodo="PM">PM</button>
+                                <div class="reloj-lectura">
+                                    <span id="reloj-digital">09:00 AM</span>
+                                    <label for="input-minutos" class="etiqueta-min">Minutos (00-59)</label>
+                                    <input
+                                        type="number"
+                                        id="input-minutos"
+                                        class="select-minutos"
+                                        min="0"
+                                        max="59"
+                                        step="1"
+                                        value="00"
+                                        inputmode="numeric"
+                                    >
+                                </div>
+                                <button type="button" class="boton-mini" id="aplicar-hora-reloj">Listo</button>
+                            </div>
+                        </div>
+                        <p id="aviso-reloj" class="aviso-reloj">
+                            AM: 09:00 a 12:30 · PM: 12:00 a 08:00
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Footer del Formulario -->
+                <div class="pie-formulario">
+                    <div class="resumen">
+                        <p id="resumen-servicio">Selecciona un servicio</p>
+                        <p id="resumen-fechahora">-</p>
+                    </div>
+                    <button type="submit" class="boton boton-claro" id="boton-confirmar">Confirmar turno</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Panel CRUD conectado a /api/turnos -->
+<section class="tarjeta-reserva panel-turnos" aria-labelledby="titulo-turnos">
+            <div class="encabezado-tarjeta">
+                <h2 id="titulo-turnos">Turnos agendados</h2>
+                <div class="acciones-panel">
+                    <button type="button" class="boton boton-claro" id="boton-recargar-turnos">Actualizar</button>
+                    <button type="button" class="boton-mini boton-peligro" id="boton-borrar-todos">Borrar todos</button>
+                </div>
+            </div>
+
+            <p id="mensaje-estado" class="mensaje-estado" role="status" aria-live="polite"></p>
+
+            <ul id="lista-turnos" class="lista-turnos">
+                <li>Cargando turnos...</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer General -->
+    <footer class="pie-pagina">
+        <div class="contenedor-pie">
+            <div class="columna-marca">
+                <h3>MR.BARBER</h3>
+                <p>Barbería &amp; estilo. Reserva online, llega y relájate.</p>
+            </div>
+            <div class="columna-info">
+                <h4>HORARIO</h4>
+                <p>Lun – Sáb · 8am - 5pm</p>
+                <p>Dom · 8am - 1pm</p>
+            </div>
+            <div class="columna-info">
+                <h4>DÓNDE ESTAMOS</h4>
+                <p>Calle Eduardo Loor &amp; Alberto Lara</p>
+                <p>+593 99 999 9999</p>
+            </div>
+            <div class="columna-info">
+                <h4>SÍGUENOS</h4>
+                <div class="redes-sociales">
+                    <a href="https://www.instagram.com/mrbarber__/" target="_blank" rel="noopener noreferrer" class="icono-red" aria-label="Instagram">
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://www.tiktok.com/@romer_mrbarber" target="_blank" rel="noopener noreferrer" class="icono-red" aria-label="TikTok">
+                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

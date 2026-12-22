@@ -1,0 +1,6 @@
+[
+  { "id": 1, "nombre": "Corte clásico", "duracionMin": 30, "precio": 7, "descripcion": "Tijera y máquina, líneas definidas y un acabado atemporal." },
+  { "id": 2, "nombre": "Fade", "duracionMin": 45, "precio": 10, "descripcion": "Degradado bajo, medio o alto, difuminado a la perfección." },
+  { "id": 3, "nombre": "Barba & perfilado", "duracionMin": 30, "precio": 7.5, "descripcion": "Navaja caliente, toalla y contorno recto para una barba impecable." },
+  { "id": 4, "nombre": "Corte + barba", "duracionMin": 60, "precio": 14, "descripcion": "El servicio completo: corte, barba y cuidado final en una sola visita." }
+]
