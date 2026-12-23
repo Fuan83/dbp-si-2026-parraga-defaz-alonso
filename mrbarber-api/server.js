@@ -11,6 +11,18 @@ const SERVICIOS_PATH = path.join(__dirname, 'data', 'servicios.json');
 const TURNOS_PATH = path.join(__dirname, 'data', 'turnos.json');
 
 const FECHA_REGEX = /^\d{4}-\d{2}-\d{2}$/;
+function fechaEsValida(fecha) {
+  if (!FECHA_REGEX.test(fecha)) return false;
+
+  const [anio, mes, dia] = fecha.split('-').map(Number);
+  const fechaCalendario = new Date(anio, mes - 1, dia);
+
+  return (
+    fechaCalendario.getFullYear() === anio &&
+    fechaCalendario.getMonth() === mes - 1 &&
+    fechaCalendario.getDate() === dia
+  );
+}
 const HORA_REGEX = /^(\d{2}):(\d{2})$/;
 
 // 1. Middlewares
@@ -70,9 +82,9 @@ function validarTurno(body, servicios) {
   if (!cliente) {
     errores.push('El nombre de quien agenda es obligatorio.');
   }
-  if (!FECHA_REGEX.test(dia) || dia < fechaHoyLocalISO()) {
-    errores.push('La fecha debe tener formato YYYY-MM-DD y ser igual o posterior a hoy.');
-  }
+  if (!fechaEsValida(dia) || dia < fechaHoyLocalISO()) {
+  errores.push('La fecha debe ser válida, tener formato YYYY-MM-DD y ser igual o posterior a hoy.');
+}
   if (!horaEnRangoPermitido(hora)) {
     errores.push('Hora fuera del rango permitido (AM 09:00-12:30 / PM 12:00-20:00).');
   }
